@@ -19,7 +19,7 @@
 
 ```json
 {
-  "name": "Akshay",
+  "name": "Akshay Sanal",
   "focus": ["Computer Systems"],
   "current": "Drinking Coffee"
 }
