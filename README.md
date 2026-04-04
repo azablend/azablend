@@ -22,8 +22,8 @@
 }
 ```
 
-## 🌱 domains
+## 🌐 contact
 
-![Systems](https://img.shields.io/badge/Systems-14532d?style=for-the-badge&logo=linux&logoColor=22c55e)
-![Architecture](https://img.shields.io/badge/Architecture-14532d?style=for-the-badge&logo=cpu&logoColor=22c55e)
-![Embedded](https://img.shields.io/badge/Embedded-14532d?style=for-the-badge&logo=arduino&logoColor=22c55e)
+[![Email](https://img.shields.io/badge/Email-14532d?style=for-the-badge&logo=gmail&logoColor=22c55e)](mailto:akshaysanal2035@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-14532d?style=for-the-badge&logo=linkedin&logoColor=22c55e)](https://linkedin.com/in/akshay-sanal-7342b7380)
+[![GitHub](https://img.shields.io/badge/GitHub-14532d?style=for-the-badge&logo=github&logoColor=22c55e)](https://github.com/ecarmio)
