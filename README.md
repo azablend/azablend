@@ -1,4 +1,3 @@
-[ banner ]
 
 # AKSHAY
 
@@ -11,7 +10,7 @@
 > status: active
 ```
 
----
+
 
 ## 🧠 whoami
 
@@ -22,7 +21,6 @@
   "current": "Drinking Coffee"
 }
 ```
----
 
 ## 🌱 domains
 
