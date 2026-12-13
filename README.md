@@ -1,23 +1,23 @@
 from pathlib import Path
-import zipfile, textwrap
+import zipfile
 
-base = Path("/mnt/data/azablend_persona5_readme")
-assets = base / "assets"
+root = Path("/mnt/data/azablend_persona5_static")
+assets = root / "assets"
 assets.mkdir(parents=True, exist_ok=True)
 
-readme = r'''<div align="center">
+readme = """<div align="center">
 
-<img src="assets/persona-style-banner.svg" alt="Akshay — Computer Systems" width="100%">
+<img src="assets/persona-style-banner.svg" alt="AKSHAY — Computer Systems" width="100%">
 
 # AKSHAY SANAL
 
-**ECE student · Computer Systems · Architecture · Building things**
+**ECE student · Computer Systems · Computer Architecture**
 
 [![GitHub](https://img.shields.io/badge/GitHub-azablend-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azablend)
 [![Focus](https://img.shields.io/badge/FOCUS-COMPUTER%20SYSTEMS-e60012?style=for-the-badge)](#)
 [![Status](https://img.shields.io/badge/STATUS-BUILDING-111111?style=for-the-badge)](#)
 
-*“Taking the long route. Building things that work.”*
+*Taking the long route. Building things that work.*
 
 </div>
 
@@ -34,7 +34,7 @@ readme = r'''<div align="center">
     "Embedded Systems",
     "Digital Design"
   ],
-  "currently": "Learning, building, and occasionally drinking coffee"
+  "currently": "Learning and building"
 }
 ```
 
@@ -42,11 +42,9 @@ readme = r'''<div align="center">
 
 I'm an ECE student interested in how computers work beneath the surface — from digital logic and processor architecture to low-level software and embedded systems.
 
-Right now, I'm strengthening my foundations and exploring projects that connect hardware and software.
-
-- Studying computer architecture and digital systems.
-- Exploring ROS-based simulation for an underwater autonomous vehicle project.
-- Building practical skills in C/C++, Python, Verilog and Linux.
+- Strengthening my foundations in computer architecture and digital systems.
+- Exploring ROS 2 simulation for an underwater autonomous vehicle.
+- Developing practical skills in C/C++, Python, Verilog and Linux.
 
 ## `./toolkit`
 
@@ -66,25 +64,19 @@ Right now, I'm strengthening my foundations and exploring projects that connect 
 ![ROS 2](https://img.shields.io/badge/ROS_2-111111?style=flat-square&logo=ros&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-111111?style=flat-square&logo=blender&logoColor=white)
 
-> This is a working list. I'll add tools as I gain hands-on experience with them.
-
 ## `./projects`
 
-A few things I'm working on or exploring:
-
-| Project | What it is | Status |
+| Project | Description | Status |
 |:--|:--|:--|
-| **Underwater AUV Simulation** | ROS 2-based simulation workflow exploring vehicle modelling and underwater environments. | In progress |
-| **Computer Architecture — THE ROAD** | A learning roadmap covering a custom ISA, RISC-V tooling, cache simulation and processor design concepts. | Learning roadmap |
-
-*More projects will appear here as they become ready to share. Check the pinned repositories below.*
+| **Underwater AUV Simulation** | ROS 2 simulation workflow for an autonomous underwater vehicle. | In progress |
+| **THE ROAD — Computer Architecture** | Learning roadmap covering ISA design, RISC-V tooling, cache simulation and processor concepts. | Learning |
 
 ## `./contact`
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-azablend-e60012?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azablend)
-[![Email](https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
 
 </div>
@@ -92,51 +84,44 @@ A few things I'm working on or exploring:
 ---
 
 <div align="center">
-
-<sub>DESIGNED WITH A PHANTOM-THIEF-INSPIRED RED / BLACK PALETTE · BUILT BY AKSHAY</sub>
-
+<sub>PERSONA-INSPIRED RED / BLACK VISUAL THEME · BUILT BY AKSHAY</sub>
 </div>
-'''
+"""
 
-svg = r'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+svg = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
   <title id="title">Akshay — Computer Systems</title>
-  <desc id="desc">Original red, black and white comic-inspired banner.</desc>
   <defs>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.7" fill="#ffffff" opacity=".22"/>
-    </pattern>
-    <pattern id="redDots" width="10" height="10" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.6" fill="#111111" opacity=".35"/>
+    <pattern id="halftone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.7" fill="#fff" opacity=".22"/>
     </pattern>
   </defs>
-  <rect width="1200" height="360" fill="#090909"/>
-  <path d="M0 0H1200L1045 82H0Z" fill="#e60012"/>
-  <path d="M0 280L270 205 410 360H0Z" fill="#e60012"/>
-  <path d="M760 0H1200V360H1090L980 245 850 270Z" fill="url(#dots)"/>
-  <path d="M0 0H390L250 360H0Z" fill="url(#dots)"/>
-  <path d="M70 78L1130 45 1080 300 35 325Z" fill="#111111" stroke="#ffffff" stroke-width="8"/>
+  <rect width="1200" height="360" fill="#080808"/>
+  <path d="M0 0H1200L1040 82H0Z" fill="#e60012"/>
+  <path d="M0 282L280 208 420 360H0Z" fill="#e60012"/>
+  <path d="M0 0H390L250 360H0Z" fill="url(#halftone)"/>
+  <path d="M780 0H1200V360H1080L970 245 850 270Z" fill="url(#halftone)"/>
+  <path d="M70 78L1130 45 1080 300 35 325Z" fill="#101010" stroke="#fff" stroke-width="8"/>
   <path d="M90 95L1105 66 1060 282 62 305Z" fill="none" stroke="#e60012" stroke-width="5"/>
-  <path d="M90 95L1105 66 1060 282 62 305Z" fill="url(#redDots)" opacity=".55"/>
   <g transform="translate(125 125) rotate(-3)">
-    <text x="0" y="0" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="7">AZABLEND / README.md</text>
-    <text x="-5" y="105" fill="#e60012" stroke="#ffffff" stroke-width="2" paint-order="stroke" font-family="Arial Black, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="-3">AKSHAY</text>
-    <text x="3" y="151" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="5">COMPUTER SYSTEMS  ·  ECE  ·  BUILDING</text>
+    <text x="0" y="0" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="7">AZABLEND / README.md</text>
+    <text x="-5" y="105" fill="#e60012" stroke="#fff" stroke-width="2" paint-order="stroke" font-family="Arial Black, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="-3">AKSHAY</text>
+    <text x="3" y="151" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="5">COMPUTER SYSTEMS · ECE · BUILDING</text>
   </g>
   <path d="M910 92L1110 85 1088 132 888 139Z" fill="#e60012"/>
-  <text x="1000" y="119" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="3">TAKE YOUR SHOT</text>
-  <path d="M0 338L1200 315" stroke="#ffffff" stroke-width="3" opacity=".8"/>
+  <text x="1000" y="119" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="3">TAKE YOUR SHOT</text>
+  <path d="M0 338L1200 315" stroke="#fff" stroke-width="3" opacity=".8"/>
 </svg>
-'''
+"""
 
-(base / "README.md").write_text(readme, encoding="utf-8")
+(root / "README.md").write_text(readme, encoding="utf-8")
 (assets / "persona-style-banner.svg").write_text(svg, encoding="utf-8")
 
-zip_path = Path("/mnt/data/azablend_persona5_readme.zip")
+zip_path = Path("/mnt/data/azablend_persona5_static.zip")
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
-    z.write(base / "README.md", "README.md")
+    z.write(root / "README.md", "README.md")
     z.write(assets / "persona-style-banner.svg", "assets/persona-style-banner.svg")
 
-print("Created:")
-print(base / "README.md")
-print(assets / "persona-style-banner.svg")
+print("Static README package created:")
 print(zip_path)
+print(root / "README.md")
+print(assets / "persona-style-banner.svg")
